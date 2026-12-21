@@ -1,0 +1,10 @@
+name: ara3469
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Compost & Soil Care Coach — plans a gentle care routine for compost bins: sessions, minutes per plant and review time (ARA 3469, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3469:
+    main: src/main.cr
